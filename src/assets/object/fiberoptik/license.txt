@@ -1,0 +1,11 @@
+Model Information:
+* title:	Fiber-optic
+* source:	https://sketchfab.com/3d-models/fiber-optic-4d697644d72c4eafa55fb5f1161ffb47
+* author:	toniflutter (https://sketchfab.com/toniflutter)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Fiber-optic" (https://sketchfab.com/3d-models/fiber-optic-4d697644d72c4eafa55fb5f1161ffb47) by toniflutter (https://sketchfab.com/toniflutter) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

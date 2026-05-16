@@ -1,0 +1,11 @@
+Model Information:
+* title:	Cable Tray Models
+* source:	https://sketchfab.com/3d-models/cable-tray-models-0b3518119f294b07aa2540ebb4c250aa
+* author:	m.usamahsafdar (https://sketchfab.com/m.usamahsafdar)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Cable Tray Models" (https://sketchfab.com/3d-models/cable-tray-models-0b3518119f294b07aa2540ebb4c250aa) by m.usamahsafdar (https://sketchfab.com/m.usamahsafdar) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
